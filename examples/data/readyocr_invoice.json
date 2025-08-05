@@ -1,0 +1,3557 @@
+{
+    "document": {
+        "pages": [
+            {
+                "pageNumber": 1,
+                "dimension": {
+                    "width": null,
+                    "height": null
+                },
+                "entities": [
+                    {
+                        "id": "34883986-9b1a-4156-be76-abda7ae397a3",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.13261547684669495,
+                            "y": 0.4700177311897278,
+                            "width": 0.009244282729923725,
+                            "height": 0.010961937718093395
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "3",
+                        "confidence": 0.9992031860351562,
+                        "language": null
+                    },
+                    {
+                        "id": "9fa604ee-2133-44ae-a20c-2727621ebcc0",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.20562408864498138,
+                            "y": 0.6477314233779907,
+                            "width": 0.07229547947645187,
+                            "height": 0.014150853268802166
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "payable",
+                        "confidence": 0.9997903442382813,
+                        "language": null
+                    },
+                    {
+                        "id": "e3f1a7cf-3736-40ea-8c8c-0d622661e3b1",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.3061331808567047,
+                            "y": 0.6479019522666931,
+                            "width": 0.11757886409759521,
+                            "height": 0.011277308687567711
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Amazon.com",
+                        "confidence": 0.9988944244384765,
+                        "language": null
+                    },
+                    {
+                        "id": "fafe285d-50bd-4bed-855a-e1c232266784",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.059650883078575134,
+                            "y": 0.7067477703094482,
+                            "width": 0.03377688676118851,
+                            "height": 0.010821823962032795
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Due",
+                        "confidence": 0.9987990570068359,
+                        "language": null
+                    },
+                    {
+                        "id": "d5e19c7e-c3cd-49e1-a80a-330f29c38d03",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.8457722067832947,
+                            "y": 0.1383010745048523,
+                            "width": 0.09499065577983856,
+                            "height": 0.011911715380847454
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "123PQR456",
+                        "confidence": 0.9977885437011719,
+                        "language": null
+                    },
+                    {
+                        "id": "a454d291-2493-4b61-af21-7e328d3aaa76",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.7806417942047119,
+                            "y": 0.24094952642917633,
+                            "width": 0.03360101953148842,
+                            "height": 0.010868266224861145
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "P.O.",
+                        "confidence": 0.9988038635253906,
+                        "language": null
+                    },
+                    {
+                        "id": "1f8d1d32-072b-44b2-934f-4ace6803f854",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.42209163308143616,
+                            "y": 0.8361642360687256,
+                            "width": 0.0370071716606617,
+                            "height": 0.011099278926849365
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "YOU",
+                        "confidence": 0.9995368957519531,
+                        "language": null
+                    },
+                    {
+                        "id": "0c1ec873-ec60-47c7-8e3d-f6aa89eb6d0f",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.20556466281414032,
+                            "y": 0.6871716380119324,
+                            "width": 0.019590232521295547,
+                            "height": 0.011176416650414467
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "30",
+                        "confidence": 0.999823989868164,
+                        "language": null
+                    },
+                    {
+                        "id": "7338b422-ac0a-4236-a7d7-b9a2f7114acb",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.7181282639503479,
+                            "y": 0.3775443434715271,
+                            "width": 0.03150859475135803,
+                            "height": 0.01098996214568615
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Unit",
+                        "confidence": 0.9988962554931641,
+                        "language": null
+                    },
+                    {
+                        "id": "e03de01d-4f7a-4447-b1b1-8c118a0a151d",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.7999286651611328,
+                            "y": 0.2237534075975418,
+                            "width": 0.033591851592063904,
+                            "height": 0.01088754739612341
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "FOR",
+                        "confidence": 0.999359130859375,
+                        "language": null
+                    },
+                    {
+                        "id": "ec118fea-540c-4ecc-aba9-08d495afb5af",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.05888254567980766,
+                            "y": 0.24077145755290985,
+                            "width": 0.0363195575773716,
+                            "height": 0.010969099588692188
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "SHIP",
+                        "confidence": 0.99908447265625,
+                        "language": null
+                    },
+                    {
+                        "id": "5e1d3940-ae67-407f-9b8a-9c75d423d184",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.0599331259727478,
+                            "y": 0.37997695803642273,
+                            "width": 0.09605710953474045,
+                            "height": 0.013920703902840614
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "5eeacb23-8a13-4003-81b1-7d9c493dc64a"
+                        ],
+                        "text": "Description",
+                        "confidence": 0.9994303894042968,
+                        "language": null
+                    },
+                    {
+                        "id": "eacca9a8-b8e3-4d8a-98c4-b58ba8ed39c4",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.11356626451015472,
+                            "y": 0.6476085186004639,
+                            "width": 0.019014433026313782,
+                            "height": 0.011452857404947281
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "all",
+                        "confidence": 0.9987704467773437,
+                        "language": null
+                    },
+                    {
+                        "id": "7a6092de-dcff-4039-89c9-ec4b6c277cc0",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.3132339119911194,
+                            "y": 0.34211617708206177,
+                            "width": 0.24064600467681885,
+                            "height": 0.014709488488733768
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "20fe9853-4f0c-415f-81e8-bbaa00f93f43"
+                        ],
+                        "text": "receiver@xzycompany.com",
+                        "confidence": 0.9555451202392579,
+                        "language": null
+                    },
+                    {
+                        "id": "a3e62377-8f7b-4fcb-8404-548d935399d6",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.05976232886314392,
+                            "y": 0.30836623907089233,
+                            "width": 0.07274983078241348,
+                            "height": 0.011604425497353077
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Different",
+                        "confidence": 0.9994775390625,
+                        "language": null
+                    },
+                    {
+                        "id": "9696d44d-0a2d-4a5d-b8dd-88675551a96d",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.5677793622016907,
+                            "y": 0.6147392988204956,
+                            "width": 0.10020183026790619,
+                            "height": 0.011281627230346203
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "5f97e4f5-f4bf-452a-ac11-7098d6b7f08c",
+                            "4106707e-4fbb-4419-a6dd-8f63c181eb29"
+                        ],
+                        "text": "Grand Total",
+                        "confidence": 0.9993622589111328,
+                        "language": null
+                    },
+                    {
+                        "id": "c7713e56-6a9e-4aee-8d77-a4dbb54a1198",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.06100904569029808,
+                            "y": 0.1380518525838852,
+                            "width": 0.13700683414936066,
+                            "height": 0.011758153326809406
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "dfb34312-7600-4871-a129-e566b544e61a",
+                            "590d2b54-9e85-4b6f-8c77-e62a80da5b00",
+                            "6ade18b8-28d1-46e8-9010-ad0e4e813d87"
+                        ],
+                        "text": "123 Some Street",
+                        "confidence": 0.9992395782470703,
+                        "language": null
+                    },
+                    {
+                        "id": "31635bfa-a7dd-4a51-b0b1-557b38aaa19a",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.8663498759269714,
+                            "y": 0.613905131816864,
+                            "width": 0.07418530434370041,
+                            "height": 0.013598685152828693
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "$6231.09",
+                        "confidence": 0.9999148559570312,
+                        "language": null
+                    },
+                    {
+                        "id": "84a3fc87-e558-409b-92f6-8f2f8e5b8ed8",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.6612425446510315,
+                            "y": 0.3992291986942291,
+                            "width": 0.004418437369167805,
+                            "height": 0.010760745964944363
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "80604a1d-59f8-45aa-a730-2d9e0d852177"
+                        ],
+                        "text": "1",
+                        "confidence": 0.9576789093017578,
+                        "language": null
+                    },
+                    {
+                        "id": "f9cacfa3-6851-4346-b267-0a9e8205c4b4",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.05992375314235687,
+                            "y": 0.40181100368499756,
+                            "width": 0.07968629896640778,
+                            "height": 0.011980365961790085
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "7261a7c5-0000-4e52-984a-186f9e251a83",
+                            "9354dbf9-c564-457c-a08a-5ab14f435354"
+                        ],
+                        "text": "Product 1",
+                        "confidence": 0.9872173309326172,
+                        "language": null
+                    },
+                    {
+                        "id": "391fb240-e3ed-49f4-8b7e-5922959a660e",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.843426525592804,
+                            "y": 0.22337102890014648,
+                            "width": 0.048193540424108505,
+                            "height": 0.01142923440784216
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Some",
+                        "confidence": 0.9987941741943359,
+                        "language": null
+                    },
+                    {
+                        "id": "3e589d64-94a9-4c4c-988b-f99419721401",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.32837849855422974,
+                            "y": 0.1719231754541397,
+                            "width": 0.2274673730134964,
+                            "height": 0.013596073724329472
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "829e0cc0-a61e-4cf8-a307-1af8650898b0"
+                        ],
+                        "text": "https://www.amazon.com",
+                        "confidence": 0.9446537780761719,
+                        "language": null
+                    },
+                    {
+                        "id": "829e0cc0-a61e-4cf8-a307-1af8650898b0",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.32837849855422974,
+                            "y": 0.1719231754541397,
+                            "width": 0.2274673730134964,
+                            "height": 0.013596073724329472
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "https://www.amazon.com",
+                        "confidence": 0.9446537780761719,
+                        "language": null
+                    },
+                    {
+                        "id": "24e16335-7f48-4fe8-b826-928df2d0fd0c",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.13826657831668854,
+                            "y": 0.3084501624107361,
+                            "width": 0.03757396712899208,
+                            "height": 0.014077846892178059
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "City,",
+                        "confidence": 0.9962173461914062,
+                        "language": null
+                    },
+                    {
+                        "id": "e8bd345b-a5b6-4d0b-ab71-fd8b96a2527a",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.096090167760849,
+                            "y": 0.7282171845436096,
+                            "width": 0.02066427655518055,
+                            "height": 0.010841314680874348
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "ID:",
+                        "confidence": 0.9959220123291016,
+                        "language": null
+                    },
+                    {
+                        "id": "04d4f5a5-15b7-40dd-b9bb-2a31132e5938",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.05887659639120102,
+                            "y": 0.4242424964904785,
+                            "width": 0.07739557325839996,
+                            "height": 0.011541541665792465
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "2a021b4f-d8ef-4a57-adad-b990c9f764b6",
+                            "19cfcf1f-2643-4357-b820-92f0120c0057"
+                        ],
+                        "text": "Service 3",
+                        "confidence": 0.9996097564697266,
+                        "language": null
+                    },
+                    {
+                        "id": "d25154bc-9a29-4314-9879-2ac00a7f99b1",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.100038081407547,
+                            "y": 0.2409435361623764,
+                            "width": 0.02258569933474064,
+                            "height": 0.010821656323969364
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "TO",
+                        "confidence": 0.9996424102783203,
+                        "language": null
+                    },
+                    {
+                        "id": "590d2b54-9e85-4b6f-8c77-e62a80da5b00",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.09376274049282074,
+                            "y": 0.13821713626384735,
+                            "width": 0.04839488863945007,
+                            "height": 0.011519261635839939
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Some",
+                        "confidence": 0.9985919952392578,
+                        "language": null
+                    },
+                    {
+                        "id": "19cfcf1f-2643-4357-b820-92f0120c0057",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.12664051353931427,
+                            "y": 0.4242875576019287,
+                            "width": 0.009631589986383915,
+                            "height": 0.011307581327855587
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "3",
+                        "confidence": 0.9993984985351563,
+                        "language": null
+                    },
+                    {
+                        "id": "3216ae2b-5e54-4210-af0c-44f514e253c1",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.84059739112854,
+                            "y": 0.2404836118221283,
+                            "width": 0.10060958564281464,
+                            "height": 0.011313661932945251
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "098ZYX7654",
+                        "confidence": 0.9826092529296875,
+                        "language": null
+                    },
+                    {
+                        "id": "aa9f43ff-b679-4755-aa98-519d77d6fee6",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.8672759532928467,
+                            "y": 0.46671777963638306,
+                            "width": 0.0742901936173439,
+                            "height": 0.013671371154487133
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "30a2b6f5-4c34-4407-9312-efdf38c98a28"
+                        ],
+                        "text": "$2168.32",
+                        "confidence": 0.9998971557617188,
+                        "language": null
+                    },
+                    {
+                        "id": "80b74dc5-bfe3-4b3c-9652-e16589d760c6",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.2854979634284973,
+                            "y": 0.7767726182937622,
+                            "width": 0.09927872568368912,
+                            "height": 0.01418084092438221
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "concerning",
+                        "confidence": 0.9991400909423828,
+                        "language": null
+                    },
+                    {
+                        "id": "c4a507b7-a762-4545-b21e-e216c0ec5e35",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.660521388053894,
+                            "y": 0.7763078808784485,
+                            "width": 0.06266864389181137,
+                            "height": 0.011797694489359856
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Service",
+                        "confidence": 0.9998283386230469,
+                        "language": null
+                    },
+                    {
+                        "id": "1dc5979f-ed5c-4788-938d-61feee1e85f5",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.5948777794837952,
+                            "y": 0.37735870480537415,
+                            "width": 0.07342320680618286,
+                            "height": 0.01411717664450407
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "102543bb-a00c-4daa-9cea-8df80fce8196"
+                        ],
+                        "text": "Quantity",
+                        "confidence": 0.9989642333984375,
+                        "language": null
+                    },
+                    {
+                        "id": "7819c15a-777d-4afb-946b-cb11e662255b",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.1389375776052475,
+                            "y": 0.17220161855220795,
+                            "width": 0.13019683957099915,
+                            "height": 0.011230078525841236
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "+1333-333-3333",
+                        "confidence": 0.9737773132324219,
+                        "language": null
+                    },
+                    {
+                        "id": "ccc42a01-4238-4d6b-b57a-3d6c4db4491d",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.1568017601966858,
+                            "y": 0.1554347276687622,
+                            "width": 0.034274037927389145,
+                            "height": 0.012461557053029537
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "XYZ,",
+                        "confidence": 0.9961441040039063,
+                        "language": null
+                    },
+                    {
+                        "id": "8c3e637d-6f4b-4da8-9a96-f19427590b60",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.7475915551185608,
+                            "y": 0.42124778032302856,
+                            "width": 0.04902859777212143,
+                            "height": 0.0135514996945858
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "$2789",
+                        "confidence": 0.9988267517089844,
+                        "language": null
+                    },
+                    {
+                        "id": "a039c174-2304-4783-aa34-b73108609bc5",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.13267269730567932,
+                            "y": 0.4472990930080414,
+                            "width": 0.009859196841716766,
+                            "height": 0.011109920218586922
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "2",
+                        "confidence": 0.9993861389160156,
+                        "language": null
+                    },
+                    {
+                        "id": "9ae35852-317b-4f86-8d40-29924755e7c4",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.8916941285133362,
+                            "y": 0.39847561717033386,
+                            "width": 0.04920629411935806,
+                            "height": 0.013822331093251705
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "$1000",
+                        "confidence": 0.9970500183105468,
+                        "language": null
+                    },
+                    {
+                        "id": "62336f62-35a0-475e-97d5-a35b876fef64",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.29450148344039917,
+                            "y": 0.172195702791214,
+                            "width": 0.00373749784193933,
+                            "height": 0.013991164043545723
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "I",
+                        "confidence": 0.75555419921875,
+                        "language": null
+                    },
+                    {
+                        "id": "a1050a84-dbb5-49e7-9d32-fd2cd56e8899",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.05961022898554802,
+                            "y": 0.17205756902694702,
+                            "width": 0.20952430367469788,
+                            "height": 0.01167317945510149
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "7381c892-3007-4755-8479-7d150422466d",
+                            "7819c15a-777d-4afb-946b-cb11e662255b"
+                        ],
+                        "text": "Phone# +1333-333-3333",
+                        "confidence": 0.9850724792480469,
+                        "language": null
+                    },
+                    {
+                        "id": "ed9598df-d61d-4af4-8b98-4f02fc694067",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.4657272696495056,
+                            "y": 0.8362315893173218,
+                            "width": 0.03401501849293709,
+                            "height": 0.011143043637275696
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "FOR",
+                        "confidence": 0.9996178436279297,
+                        "language": null
+                    },
+                    {
+                        "id": "9158f568-331a-4a2e-a301-93446745713c",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.780641496181488,
+                            "y": 0.24042895436286926,
+                            "width": 0.16056545078754425,
+                            "height": 0.011431274935603142
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "3216ae2b-5e54-4210-af0c-44f514e253c1",
+                            "a454d291-2493-4b61-af21-7e328d3aaa76",
+                            "ffd67eea-7843-43f1-8734-79b91804f3d9"
+                        ],
+                        "text": "P.O. # 098ZYX7654",
+                        "confidence": 0.9932067108154297,
+                        "language": null
+                    },
+                    {
+                        "id": "b694a1ec-79f9-4d6f-a9f3-69a9eba5d0c5",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.7548674941062927,
+                            "y": 0.37758734822273254,
+                            "width": 0.04186619818210602,
+                            "height": 0.011001222766935825
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Price",
+                        "confidence": 0.9989870452880859,
+                        "language": null
+                    },
+                    {
+                        "id": "6310bc9c-14bd-4b2b-8812-5e2d50cda985",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.09472031146287918,
+                            "y": 0.2573656737804413,
+                            "width": 0.07627617567777634,
+                            "height": 0.011546051129698753
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Receiver",
+                        "confidence": 0.9997050476074218,
+                        "language": null
+                    },
+                    {
+                        "id": "882f4612-0902-4f63-aca2-8a37e439bd5b",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.7852652668952942,
+                            "y": 0.155435249209404,
+                            "width": 0.1527409702539444,
+                            "height": 0.011304683052003384
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "94fb4abb-34b2-48bc-acff-2b4a41bec7bc",
+                            "95864e87-fd5e-4329-98b9-23ece4bb4edc"
+                        ],
+                        "text": "DATE 01-Jan-2021",
+                        "confidence": 0.9971418762207032,
+                        "language": null
+                    },
+                    {
+                        "id": "f59f2953-f958-4f7b-b1b7-4accca116e9d",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.09413625299930573,
+                            "y": 0.2745475769042969,
+                            "width": 0.08878710865974426,
+                            "height": 0.014295649714767933
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Company",
+                        "confidence": 0.9996166229248047,
+                        "language": null
+                    },
+                    {
+                        "id": "94fb4abb-34b2-48bc-acff-2b4a41bec7bc",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.7852655649185181,
+                            "y": 0.1559457778930664,
+                            "width": 0.041989341378211975,
+                            "height": 0.01074988767504692
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "DATE",
+                        "confidence": 0.9992935180664062,
+                        "language": null
+                    },
+                    {
+                        "id": "3d733e75-f8d3-4a83-b923-903ec3d518e5",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.1381322145462036,
+                            "y": 0.6476776599884033,
+                            "width": 0.06084057316184044,
+                            "height": 0.011602229438722134
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "checks",
+                        "confidence": 0.9998587036132812,
+                        "language": null
+                    },
+                    {
+                        "id": "37ccec0d-4488-44b3-b338-2eb6ddf1aad6",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.7389755249023438,
+                            "y": 0.13847345113754272,
+                            "width": 0.07397843897342682,
+                            "height": 0.011071907356381416
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "INVOICE",
+                        "confidence": 0.9979779815673828,
+                        "language": null
+                    },
+                    {
+                        "id": "70f0b92f-91df-4f41-b0ba-66b1cf9620c9",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.49606359004974365,
+                            "y": 0.7766730189323425,
+                            "width": 0.07026378810405731,
+                            "height": 0.011443385854363441
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "contact",
+                        "confidence": 0.9998307800292969,
+                        "language": null
+                    },
+                    {
+                        "id": "d88990e9-afdd-46e8-8bb6-abba90b45578",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.22266341745853424,
+                            "y": 0.30872786045074463,
+                            "width": 0.033352967351675034,
+                            "height": 0.011037802323698997
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "USA",
+                        "confidence": 0.9996400451660157,
+                        "language": null
+                    },
+                    {
+                        "id": "9354dbf9-c564-457c-a08a-5ab14f435354",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.1346767544746399,
+                            "y": 0.4018220901489258,
+                            "width": 0.004932818002998829,
+                            "height": 0.010990571230649948
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "1",
+                        "confidence": 0.9747332000732422,
+                        "language": null
+                    },
+                    {
+                        "id": "80604a1d-59f8-45aa-a730-2d9e0d852177",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.6612425446510315,
+                            "y": 0.3992291986942291,
+                            "width": 0.004418437369167805,
+                            "height": 0.010760745964944363
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "1",
+                        "confidence": 0.9576789093017578,
+                        "language": null
+                    },
+                    {
+                        "id": "a2dc608f-a9cc-416e-83af-22e9d86aff33",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.8768672943115234,
+                            "y": 0.4439133405685425,
+                            "width": 0.06432907283306122,
+                            "height": 0.013730891980230808
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "$212.08",
+                        "confidence": 0.9999344635009766,
+                        "language": null
+                    },
+                    {
+                        "id": "b21c81bf-6596-4be5-9865-7f6d6a4531e6",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.12863843142986298,
+                            "y": 0.7281620502471924,
+                            "width": 0.08848661929368973,
+                            "height": 0.011009958572685719
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "12-3456789",
+                        "confidence": 0.9986209106445313,
+                        "language": null
+                    },
+                    {
+                        "id": "03f15419-6b35-44c0-8ae3-23de3366f042",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.19876384735107422,
+                            "y": 0.776591956615448,
+                            "width": 0.08058534562587738,
+                            "height": 0.013886175118386745
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "questions",
+                        "confidence": 0.9993218231201172,
+                        "language": null
+                    },
+                    {
+                        "id": "a5dee07e-6631-4f40-849a-0b9d83fef037",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.8868082165718079,
+                            "y": 0.5934802889823914,
+                            "width": 0.05349825695157051,
+                            "height": 0.013898857869207859
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "5bc63dfc-ce06-4d4b-b8fc-548dfddfc628"
+                        ],
+                        "text": "$61.69",
+                        "confidence": 0.9996428680419922,
+                        "language": null
+                    },
+                    {
+                        "id": "9bc46db7-ea57-44b8-a380-54d18f4a476c",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.7181282639503479,
+                            "y": 0.37749528884887695,
+                            "width": 0.07860542088747025,
+                            "height": 0.011131500825285912
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "b694a1ec-79f9-4d6f-a9f3-69a9eba5d0c5",
+                            "7338b422-ac0a-4236-a7d7-b9a2f7114acb"
+                        ],
+                        "text": "Unit Price",
+                        "confidence": 0.9989415740966797,
+                        "language": null
+                    },
+                    {
+                        "id": "2242f698-c5ab-4fe0-bfac-7ab69aa515ce",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.05976232886314392,
+                            "y": 0.3082370460033417,
+                            "width": 0.19625559449195862,
+                            "height": 0.014373005367815495
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "24e16335-7f48-4fe8-b826-928df2d0fd0c",
+                            "a3e62377-8f7b-4fcb-8404-548d935399d6",
+                            "d88990e9-afdd-46e8-8bb6-abba90b45578",
+                            "ec8ec7e8-b162-43c3-a095-20d114fff34b"
+                        ],
+                        "text": "Different City, XYZ, USA",
+                        "confidence": 0.9980514526367188,
+                        "language": null
+                    },
+                    {
+                        "id": "2f09f110-0317-4cd7-9c19-ea3704a45082",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.6589041948318481,
+                            "y": 0.44476547837257385,
+                            "width": 0.009718353860080242,
+                            "height": 0.010968259535729885
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "2",
+                        "confidence": 0.999581069946289,
+                        "language": null
+                    },
+                    {
+                        "id": "313c75fe-dbff-4f8c-bc4c-1ed5005518a0",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.3590705096721649,
+                            "y": 0.8362815380096436,
+                            "width": 0.0576145276427269,
+                            "height": 0.010882123373448849
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "THANK",
+                        "confidence": 0.9998007965087891,
+                        "language": null
+                    },
+                    {
+                        "id": "ef75d3c2-868f-42b4-9bc7-66ff05865892",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.28355586528778076,
+                            "y": 0.6478850841522217,
+                            "width": 0.01736569218337536,
+                            "height": 0.01114590372890234
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "to",
+                        "confidence": 0.9997806549072266,
+                        "language": null
+                    },
+                    {
+                        "id": "392401dd-1a09-446e-ad66-d61380292393",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.8182480335235596,
+                            "y": 0.13837873935699463,
+                            "width": 0.010738272219896317,
+                            "height": 0.010936044156551361
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "#",
+                        "confidence": 0.9977034759521485,
+                        "language": null
+                    },
+                    {
+                        "id": "ba7b3516-6867-4d68-8d18-f454175d76f6",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.06008347123861313,
+                            "y": 0.6870323419570923,
+                            "width": 0.21074756979942322,
+                            "height": 0.014360509812831879
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "0c1ec873-ec60-47c7-8e3d-f6aa89eb6d0f",
+                            "d65f04be-4d36-49cd-9051-e1c2682f2f25",
+                            "936c6d39-b0f5-43e2-8a30-92efdee1a12e",
+                            "bf77aafd-3c29-4fcb-9f81-14eeaf8fb3e4"
+                        ],
+                        "text": "Payment Terms: 30 days",
+                        "confidence": 0.9991603088378906,
+                        "language": null
+                    },
+                    {
+                        "id": "9813a397-338b-4893-8673-ae27ea924d08",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.16112971305847168,
+                            "y": 0.7793018221855164,
+                            "width": 0.0324607715010643,
+                            "height": 0.011024603620171547
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "any",
+                        "confidence": 0.9999303436279297,
+                        "language": null
+                    },
+                    {
+                        "id": "3bf432af-b70f-4391-a3e7-1e8d2a69c89b",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.05894303321838379,
+                            "y": 0.1551123857498169,
+                            "width": 0.17227979004383087,
+                            "height": 0.01420271024107933
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "ccc42a01-4238-4d6b-b57a-3d6c4db4491d",
+                            "916da279-990d-4d4f-b492-50538af3be3e",
+                            "e72f7636-154c-4212-aa71-611b987bccdd",
+                            "07ff7974-a0a0-46c4-b9c8-fc2e6e4990e0"
+                        ],
+                        "text": "Some City, XYZ, USA",
+                        "confidence": 0.9974515533447266,
+                        "language": null
+                    },
+                    {
+                        "id": "8d32aeae-2ddf-46ab-a782-4b4462fb9be1",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.5719531774520874,
+                            "y": 0.7765401005744934,
+                            "width": 0.08436894416809082,
+                            "height": 0.011441458947956562
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Customer",
+                        "confidence": 0.9993348693847657,
+                        "language": null
+                    },
+                    {
+                        "id": "12ee3e61-7fb7-4d36-9b77-4c12ac884983",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.6386228799819946,
+                            "y": 0.5944607257843018,
+                            "width": 0.029978511855006218,
+                            "height": 0.011097759939730167
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Tax",
+                        "confidence": 0.99916748046875,
+                        "language": null
+                    },
+                    {
+                        "id": "741f4558-4fb5-4516-b592-da83144a32e5",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.05848150700330734,
+                            "y": 0.2573656737804413,
+                            "width": 0.11251498013734818,
+                            "height": 0.011584055610001087
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "940adf5c-df01-40d7-9aa4-7d7bc2047f01",
+                            "6310bc9c-14bd-4b2b-8812-5e2d50cda985"
+                        ],
+                        "text": "The Receiver",
+                        "confidence": 0.999766845703125,
+                        "language": null
+                    },
+                    {
+                        "id": "b26100ac-4933-4a9c-b466-69cb7adb6db4",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.059098370373249054,
+                            "y": 0.7281150221824646,
+                            "width": 0.15802668035030365,
+                            "height": 0.011127660982310772
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "c4af3fa9-29a8-4a41-9251-9e3c2d6607e8",
+                            "e8bd345b-a5b6-4d0b-ab71-fd8b96a2527a",
+                            "b21c81bf-6596-4be5-9865-7f6d6a4531e6"
+                        ],
+                        "text": "VAT ID: 12-3456789",
+                        "confidence": 0.9974151611328125,
+                        "language": null
+                    },
+                    {
+                        "id": "856b8385-aef8-46f6-9b32-6bce8dd8765c",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.6273887753486633,
+                            "y": 0.574093222618103,
+                            "width": 0.04063465818762779,
+                            "height": 0.011342768557369709
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "1cb29a33-55a8-4aca-a3ac-e59766fcde7e"
+                        ],
+                        "text": "Total",
+                        "confidence": 0.9992519378662109,
+                        "language": null
+                    },
+                    {
+                        "id": "9fed59f3-f187-4fc0-8d56-bf760b16e8db",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.05897082760930061,
+                            "y": 0.27492016553878784,
+                            "width": 0.029832327738404274,
+                            "height": 0.010997519828379154
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "XZY",
+                        "confidence": 0.9988323974609375,
+                        "language": null
+                    },
+                    {
+                        "id": "748a21cb-29d3-463c-9a36-4d770320bc2c",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.5597703456878662,
+                            "y": 0.8361771106719971,
+                            "width": 0.07960934191942215,
+                            "height": 0.011161397211253643
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "BUSINESS!",
+                        "confidence": 0.9941765594482422,
+                        "language": null
+                    },
+                    {
+                        "id": "d50ef108-34f2-4f4e-b6ea-3593c68b6238",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.7475915551185608,
+                            "y": 0.42124778032302856,
+                            "width": 0.04902859777212143,
+                            "height": 0.0135514996945858
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "8c3e637d-6f4b-4da8-9a96-f19427590b60"
+                        ],
+                        "text": "$2789",
+                        "confidence": 0.9988267517089844,
+                        "language": null
+                    },
+                    {
+                        "id": "4384565b-c081-47e7-a0ad-bc146d011b05",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.661055326461792,
+                            "y": 0.4673154056072235,
+                            "width": 0.004795868415385485,
+                            "height": 0.010886694304645061
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "ab594f80-e4d6-43cd-b369-2f773ebe5f45"
+                        ],
+                        "text": "1",
+                        "confidence": 0.9293315124511718,
+                        "language": null
+                    },
+                    {
+                        "id": "2f9d9a36-50ac-42cf-b3f8-99ecf7529359",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.05952855572104454,
+                            "y": 0.7766342759132385,
+                            "width": 0.009042458608746529,
+                            "height": 0.010940647684037685
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "If",
+                        "confidence": 0.9990323638916015,
+                        "language": null
+                    },
+                    {
+                        "id": "bdde8c9e-3762-41cd-9dfc-f69c6f2989a1",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.28940168023109436,
+                            "y": 0.3426513671875,
+                            "width": 0.003354729153215885,
+                            "height": 0.013920774683356285
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "I",
+                        "confidence": 0.6397841644287109,
+                        "language": null
+                    },
+                    {
+                        "id": "d65f04be-4d36-49cd-9051-e1c2682f2f25",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.23055727779865265,
+                            "y": 0.6870323419570923,
+                            "width": 0.040273673832416534,
+                            "height": 0.01402775477617979
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "days",
+                        "confidence": 0.9993752288818359,
+                        "language": null
+                    },
+                    {
+                        "id": "3ec66505-e2eb-4853-a078-8041475e7ad6",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.05963968485593796,
+                            "y": 0.4472070038318634,
+                            "width": 0.08289223909378052,
+                            "height": 0.011324442923069
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "df41714e-cefd-47e2-9f70-4f0b4032f730",
+                            "a039c174-2304-4783-aa34-b73108609bc5"
+                        ],
+                        "text": "Product 2",
+                        "confidence": 0.9995201110839844,
+                        "language": null
+                    },
+                    {
+                        "id": "df41714e-cefd-47e2-9f70-4f0b4032f730",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.05963968485593796,
+                            "y": 0.4472227990627289,
+                            "width": 0.06766103953123093,
+                            "height": 0.01130865328013897
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Product",
+                        "confidence": 0.9996540832519532,
+                        "language": null
+                    },
+                    {
+                        "id": "5f97e4f5-f4bf-452a-ac11-7098d6b7f08c",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.5677793622016907,
+                            "y": 0.6147863864898682,
+                            "width": 0.054279766976833344,
+                            "height": 0.011234547011554241
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Grand",
+                        "confidence": 0.9996824645996094,
+                        "language": null
+                    },
+                    {
+                        "id": "19106ac4-7895-41bc-9e93-c2be233b6512",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.058988306671381,
+                            "y": 0.2918183505535126,
+                            "width": 0.029242925345897675,
+                            "height": 0.011183912865817547
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "789",
+                        "confidence": 0.9997350311279297,
+                        "language": null
+                    },
+                    {
+                        "id": "2a021b4f-d8ef-4a57-adad-b990c9f764b6",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.05887659639120102,
+                            "y": 0.42425838112831116,
+                            "width": 0.062074463814496994,
+                            "height": 0.011525635607540607
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Service",
+                        "confidence": 0.9998210144042968,
+                        "language": null
+                    },
+                    {
+                        "id": "80649c50-d1ae-4023-969e-545d7dd02f72",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.35907045006752014,
+                            "y": 0.8359821438789368,
+                            "width": 0.2803092300891876,
+                            "height": 0.011558995582163334
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "748a21cb-29d3-463c-9a36-4d770320bc2c",
+                            "313c75fe-dbff-4f8c-bc4c-1ed5005518a0",
+                            "22d37370-f8cf-4216-8c58-b274728b1afd",
+                            "ed9598df-d61d-4af4-8b98-4f02fc694067",
+                            "1f8d1d32-072b-44b2-934f-4ace6803f854"
+                        ],
+                        "text": "THANK YOU FOR YOUR BUSINESS!",
+                        "confidence": 0.9985685729980469,
+                        "language": null
+                    },
+                    {
+                        "id": "6ade18b8-28d1-46e8-9010-ad0e4e813d87",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.06100909411907196,
+                            "y": 0.13826164603233337,
+                            "width": 0.02731417492032051,
+                            "height": 0.0112836342304945
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "123",
+                        "confidence": 0.9993551635742187,
+                        "language": null
+                    },
+                    {
+                        "id": "1cb29a33-55a8-4aca-a3ac-e59766fcde7e",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.6273887753486633,
+                            "y": 0.574093222618103,
+                            "width": 0.04063465818762779,
+                            "height": 0.011342768557369709
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Total",
+                        "confidence": 0.9992519378662109,
+                        "language": null
+                    },
+                    {
+                        "id": "ffba89e6-1664-41d7-ae10-69a224582f52",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.6386228799819946,
+                            "y": 0.5944607257843018,
+                            "width": 0.029978511855006218,
+                            "height": 0.011097759939730167
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "12ee3e61-7fb7-4d36-9b77-4c12ac884983"
+                        ],
+                        "text": "Tax",
+                        "confidence": 0.99916748046875,
+                        "language": null
+                    },
+                    {
+                        "id": "fa28463f-4a83-4999-86ec-7477f0c358f2",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.16882739961147308,
+                            "y": 0.2918735444545746,
+                            "width": 0.06772859394550323,
+                            "height": 0.011403348296880722
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Avenue",
+                        "confidence": 0.9998317718505859,
+                        "language": null
+                    },
+                    {
+                        "id": "8e012200-260e-4edc-ac6c-d47099303a38",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.059703826904296875,
+                            "y": 0.46999841928482056,
+                            "width": 0.08215603232383728,
+                            "height": 0.011241937056183815
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "f5b4c7ba-01b3-4180-ac8a-6d4030163eab",
+                            "34883986-9b1a-4156-be76-abda7ae397a3"
+                        ],
+                        "text": "Product 3",
+                        "confidence": 0.9994425201416015,
+                        "language": null
+                    },
+                    {
+                        "id": "cedd17c4-ede8-4a66-99b1-d7ccacb1045e",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.738975465297699,
+                            "y": 0.13826052844524384,
+                            "width": 0.20178738236427307,
+                            "height": 0.012065110728144646
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "d5e19c7e-c3cd-49e1-a80a-330f29c38d03",
+                            "37ccec0d-4488-44b3-b338-2eb6ddf1aad6",
+                            "392401dd-1a09-446e-ad66-d61380292393"
+                        ],
+                        "text": "INVOICE # 123PQR456",
+                        "confidence": 0.9978233337402344,
+                        "language": null
+                    },
+                    {
+                        "id": "6fda2294-3131-4fb3-a55d-ab7363ca9026",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.058988306671381,
+                            "y": 0.2916630506515503,
+                            "width": 0.17756769061088562,
+                            "height": 0.011728779412806034
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "fa28463f-4a83-4999-86ec-7477f0c358f2",
+                            "19106ac4-7895-41bc-9e93-c2be233b6512",
+                            "f031047e-c73e-432c-8bbc-94bb6031eda0"
+                        ],
+                        "text": "789 Another Avenue",
+                        "confidence": 0.9998331451416016,
+                        "language": null
+                    },
+                    {
+                        "id": "64f3861f-f5f2-4ec3-9ba6-68f4a8fbfd6e",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.8663498759269714,
+                            "y": 0.613905131816864,
+                            "width": 0.07418530434370041,
+                            "height": 0.013598685152828693
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "31635bfa-a7dd-4a51-b0b1-557b38aaa19a"
+                        ],
+                        "text": "$6231.09",
+                        "confidence": 0.9999148559570312,
+                        "language": null
+                    },
+                    {
+                        "id": "ec8ec7e8-b162-43c3-a095-20d114fff34b",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.18196888267993927,
+                            "y": 0.30868780612945557,
+                            "width": 0.03431051969528198,
+                            "height": 0.012594187632203102
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "XYZ,",
+                        "confidence": 0.9968708801269531,
+                        "language": null
+                    },
+                    {
+                        "id": "d5f5043c-44a4-4d6a-a6b4-9a949781d879",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.7548858523368835,
+                            "y": 0.07128024846315384,
+                            "width": 0.18333977460861206,
+                            "height": 0.02501879818737507
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "20280957-0615-4a18-b1c8-4a553cd7f547"
+                        ],
+                        "text": "INVOICE",
+                        "confidence": 0.998227310180664,
+                        "language": null
+                    },
+                    {
+                        "id": "41cd725c-ee0d-4d3a-bb27-c76092d95fdf",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.7476416230201721,
+                            "y": 0.3984556794166565,
+                            "width": 0.04932698979973793,
+                            "height": 0.013930577784776688
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "$1000",
+                        "confidence": 0.9980922698974609,
+                        "language": null
+                    },
+                    {
+                        "id": "87731f5b-da7a-4155-ae24-1a0300a803af",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.07342835515737534,
+                            "y": 0.7794827222824097,
+                            "width": 0.031805407255887985,
+                            "height": 0.010777250863611698
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "you",
+                        "confidence": 0.9752550506591797,
+                        "language": null
+                    },
+                    {
+                        "id": "10234655-49cd-46d4-9bf6-656f8a266100",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.8917558789253235,
+                            "y": 0.4211842715740204,
+                            "width": 0.04870225116610527,
+                            "height": 0.013597054407000542
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "4d7c9155-bfd2-4141-8c5d-e7206b11a780"
+                        ],
+                        "text": "$2789",
+                        "confidence": 0.9997650146484375,
+                        "language": null
+                    },
+                    {
+                        "id": "73974651-98c3-4c9e-b360-fcc8245b5410",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.13926316797733307,
+                            "y": 0.3425038456916809,
+                            "width": 0.13077779114246368,
+                            "height": 0.011373049579560757
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "+1222-222-2222",
+                        "confidence": 0.9871054077148438,
+                        "language": null
+                    },
+                    {
+                        "id": "4d7c9155-bfd2-4141-8c5d-e7206b11a780",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.8917558789253235,
+                            "y": 0.4211842715740204,
+                            "width": 0.04870225116610527,
+                            "height": 0.013597054407000542
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "$2789",
+                        "confidence": 0.9997650146484375,
+                        "language": null
+                    },
+                    {
+                        "id": "ffd67eea-7843-43f1-8734-79b91804f3d9",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.8199524283409119,
+                            "y": 0.2405446171760559,
+                            "width": 0.011154701001942158,
+                            "height": 0.011132349260151386
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "#",
+                        "confidence": 0.9982069396972656,
+                        "language": null
+                    },
+                    {
+                        "id": "22d37370-f8cf-4216-8c58-b274728b1afd",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.5055022239685059,
+                            "y": 0.8361825942993164,
+                            "width": 0.04790578410029411,
+                            "height": 0.01114790141582489
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "YOUR",
+                        "confidence": 0.9997107696533203,
+                        "language": null
+                    },
+                    {
+                        "id": "dc729402-0c3f-4b92-9e21-c5d36a3f599a",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.7379456758499146,
+                            "y": 0.7766540050506592,
+                            "width": 0.003163076238706708,
+                            "height": 0.01382338535040617
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "I",
+                        "confidence": 0.564323959350586,
+                        "language": null
+                    },
+                    {
+                        "id": "b4cf0a2e-7c29-4903-9fa5-529d6e979f0a",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.05901758372783661,
+                            "y": 0.06689336895942688,
+                            "width": 0.14849333465099335,
+                            "height": 0.014265688136219978
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Amazon.com",
+                        "confidence": 0.9988809967041016,
+                        "language": null
+                    },
+                    {
+                        "id": "82dec3e8-d27a-4690-a230-1a1b8612efbb",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.05923007056117058,
+                            "y": 0.6478773951530457,
+                            "width": 0.04841411113739014,
+                            "height": 0.011305153369903564
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Make",
+                        "confidence": 0.9997532653808594,
+                        "language": null
+                    },
+                    {
+                        "id": "612a4400-482a-4325-924f-be9b0084c03a",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.8670489192008972,
+                            "y": 0.5733979940414429,
+                            "width": 0.07387370616197586,
+                            "height": 0.0140369338914752
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "12cbabcb-56e3-45d7-adca-5ad948043e28"
+                        ],
+                        "text": "$6169.40",
+                        "confidence": 0.9998068237304687,
+                        "language": null
+                    },
+                    {
+                        "id": "7a973365-3939-4cc7-a9ba-7ee6cf1d222e",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.8768672943115234,
+                            "y": 0.4439133405685425,
+                            "width": 0.06432907283306122,
+                            "height": 0.013730891980230808
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "a2dc608f-a9cc-416e-83af-22e9d86aff33"
+                        ],
+                        "text": "$212.08",
+                        "confidence": 0.9999344635009766,
+                        "language": null
+                    },
+                    {
+                        "id": "414f4b18-2756-4b57-820f-e15bf3254e6a",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.8975138664245605,
+                            "y": 0.22341398894786835,
+                            "width": 0.04386390000581741,
+                            "height": 0.011324582621455193
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Work",
+                        "confidence": 0.9996083068847657,
+                        "language": null
+                    },
+                    {
+                        "id": "ab594f80-e4d6-43cd-b369-2f773ebe5f45",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.661055326461792,
+                            "y": 0.4673154056072235,
+                            "width": 0.004795868415385485,
+                            "height": 0.010886694304645061
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "1",
+                        "confidence": 0.9293315124511718,
+                        "language": null
+                    },
+                    {
+                        "id": "12cbabcb-56e3-45d7-adca-5ad948043e28",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.8670489192008972,
+                            "y": 0.5733979940414429,
+                            "width": 0.07387370616197586,
+                            "height": 0.0140369338914752
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "$6169.40",
+                        "confidence": 0.9998068237304687,
+                        "language": null
+                    },
+                    {
+                        "id": "cf9f34ae-2323-4113-bbc7-f7df782909c5",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.7999284267425537,
+                            "y": 0.2233186960220337,
+                            "width": 0.14144933223724365,
+                            "height": 0.011527282185852528
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "e03de01d-4f7a-4447-b1b1-8c118a0a151d",
+                            "391fb240-e3ed-49f4-8b7e-5922959a660e",
+                            "414f4b18-2756-4b57-820f-e15bf3254e6a"
+                        ],
+                        "text": "FOR Some Work",
+                        "confidence": 0.9992538452148437,
+                        "language": null
+                    },
+                    {
+                        "id": "9e83adea-bdba-4111-8228-81a71df76fe4",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.05922995135188103,
+                            "y": 0.6473106741905212,
+                            "width": 0.3644837737083435,
+                            "height": 0.014721184968948364
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "ef75d3c2-868f-42b4-9bc7-66ff05865892",
+                            "eacca9a8-b8e3-4d8a-98c4-b58ba8ed39c4",
+                            "9fa604ee-2133-44ae-a20c-2727621ebcc0",
+                            "82dec3e8-d27a-4690-a230-1a1b8612efbb",
+                            "e3f1a7cf-3736-40ea-8c8c-0d622661e3b1",
+                            "3d733e75-f8d3-4a83-b923-903ec3d518e5"
+                        ],
+                        "text": "Make all checks payable to Amazon.com",
+                        "confidence": 0.9994746398925781,
+                        "language": null
+                    },
+                    {
+                        "id": "960e2cb9-1727-4b3f-9658-ecd35d964e0f",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.42320236563682556,
+                            "y": 0.7763050198554993,
+                            "width": 0.06659376621246338,
+                            "height": 0.01264970749616623
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "invoice,",
+                        "confidence": 0.94616455078125,
+                        "language": null
+                    },
+                    {
+                        "id": "102543bb-a00c-4daa-9cea-8df80fce8196",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.5948777794837952,
+                            "y": 0.37735870480537415,
+                            "width": 0.07342320680618286,
+                            "height": 0.01411717664450407
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Quantity",
+                        "confidence": 0.9989642333984375,
+                        "language": null
+                    },
+                    {
+                        "id": "95864e87-fd5e-4329-98b9-23ece4bb4edc",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.8373676538467407,
+                            "y": 0.155435249209404,
+                            "width": 0.10063858330249786,
+                            "height": 0.011249683797359467
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "01-Jan-2021",
+                        "confidence": 0.9949903869628907,
+                        "language": null
+                    },
+                    {
+                        "id": "30a2b6f5-4c34-4407-9312-efdf38c98a28",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.8672759532928467,
+                            "y": 0.46671777963638306,
+                            "width": 0.0742901936173439,
+                            "height": 0.013671371154487133
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "$2168.32",
+                        "confidence": 0.9998971557617188,
+                        "language": null
+                    },
+                    {
+                        "id": "79f78351-3540-42e7-8689-91729010ae59",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.8916941285133362,
+                            "y": 0.39847561717033386,
+                            "width": 0.04920629411935806,
+                            "height": 0.013822331093251705
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "9ae35852-317b-4f86-8d40-29924755e7c4"
+                        ],
+                        "text": "$1000",
+                        "confidence": 0.9970500183105468,
+                        "language": null
+                    },
+                    {
+                        "id": "c87e4281-cc6c-4f25-a646-349964066da2",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.872251033782959,
+                            "y": 0.37865498661994934,
+                            "width": 0.06933055073022842,
+                            "height": 0.011358014307916164
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "7f8b6737-bc71-40a0-91af-1d48cbb9d040"
+                        ],
+                        "text": "Amount",
+                        "confidence": 0.9997822570800782,
+                        "language": null
+                    },
+                    {
+                        "id": "7261a7c5-0000-4e52-984a-186f9e251a83",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.05992375314235687,
+                            "y": 0.40182337164878845,
+                            "width": 0.06781214475631714,
+                            "height": 0.011968020349740982
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Product",
+                        "confidence": 0.9997013854980469,
+                        "language": null
+                    },
+                    {
+                        "id": "7cf085ce-4858-41f1-83d3-e33ef262617e",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.05965070426464081,
+                            "y": 0.7062241435050964,
+                            "width": 0.18768393993377686,
+                            "height": 0.012433718889951706
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "fafe285d-50bd-4bed-855a-e1c232266784",
+                            "cd59f807-5226-411d-a86b-3f875b74a4c3",
+                            "232bf46d-ec50-49b3-bc96-6114be23c89f"
+                        ],
+                        "text": "Due Date: 01/31/2021",
+                        "confidence": 0.9991472625732422,
+                        "language": null
+                    },
+                    {
+                        "id": "f296a441-4f81-4546-89ac-3a17a5d9dc1c",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.05952855572104454,
+                            "y": 0.7758036255836487,
+                            "width": 0.8280179500579834,
+                            "height": 0.015378803946077824
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "7b89c21f-9d56-4744-9346-f3fa076c30c2",
+                            "960e2cb9-1727-4b3f-9658-ecd35d964e0f",
+                            "80b74dc5-bfe3-4b3c-9652-e16589d760c6",
+                            "4f747f46-71c2-45b6-a9cf-78d86ede45b7",
+                            "dc729402-0c3f-4b92-9e21-c5d36a3f599a",
+                            "9813a397-338b-4893-8673-ae27ea924d08",
+                            "c4a507b7-a762-4545-b21e-e216c0ec5e35",
+                            "2f9d9a36-50ac-42cf-b3f8-99ecf7529359",
+                            "716b67e3-8181-4a4a-a22b-6a00bbe4a66e",
+                            "87731f5b-da7a-4155-ae24-1a0300a803af",
+                            "8d32aeae-2ddf-46ab-a782-4b4462fb9be1",
+                            "03f15419-6b35-44c0-8ae3-23de3366f042",
+                            "70f0b92f-91df-4f41-b0ba-66b1cf9620c9"
+                        ],
+                        "text": "If you have any questions concerning this invoice, contact Customer Service I +1 333-333-3333",
+                        "confidence": 0.9577381134033203,
+                        "language": null
+                    },
+                    {
+                        "id": "cd59f807-5226-411d-a86b-3f875b74a4c3",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.09952183067798615,
+                            "y": 0.7064160704612732,
+                            "width": 0.04520001262426376,
+                            "height": 0.011304395273327827
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Date:",
+                        "confidence": 0.9993886566162109,
+                        "language": null
+                    },
+                    {
+                        "id": "29ca0f2f-108d-40c8-883f-49a467d9fde8",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.28940168023109436,
+                            "y": 0.3426513671875,
+                            "width": 0.003354729153215885,
+                            "height": 0.013920774683356285
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "bdde8c9e-3762-41cd-9dfc-f69c6f2989a1"
+                        ],
+                        "text": "I",
+                        "confidence": 0.6397841644287109,
+                        "language": null
+                    },
+                    {
+                        "id": "e72f7636-154c-4212-aa71-611b987bccdd",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.05894315242767334,
+                            "y": 0.1554841697216034,
+                            "width": 0.04834982752799988,
+                            "height": 0.011219983920454979
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Some",
+                        "confidence": 0.9989466094970703,
+                        "language": null
+                    },
+                    {
+                        "id": "07ff7974-a0a0-46c4-b9c8-fc2e6e4990e0",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.11297503858804703,
+                            "y": 0.1551971584558487,
+                            "width": 0.037991661578416824,
+                            "height": 0.014060895889997482
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "City,",
+                        "confidence": 0.9949797058105468,
+                        "language": null
+                    },
+                    {
+                        "id": "88db4790-01ea-4d15-adbe-3ed2aaaca919",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.7327912449836731,
+                            "y": 0.4438464641571045,
+                            "width": 0.06512059271335602,
+                            "height": 0.01393120177090168
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "ca34ae9b-ce9c-4818-a91b-4263b9dc597c"
+                        ],
+                        "text": "$106.04",
+                        "confidence": 0.9999051666259766,
+                        "language": null
+                    },
+                    {
+                        "id": "5bc63dfc-ce06-4d4b-b8fc-548dfddfc628",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.8868082165718079,
+                            "y": 0.5934802889823914,
+                            "width": 0.05349825695157051,
+                            "height": 0.013898857869207859
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "$61.69",
+                        "confidence": 0.9996428680419922,
+                        "language": null
+                    },
+                    {
+                        "id": "7b89c21f-9d56-4744-9346-f3fa076c30c2",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.11146339774131775,
+                            "y": 0.7766156792640686,
+                            "width": 0.043292198330163956,
+                            "height": 0.011293969117105007
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "have",
+                        "confidence": 0.9999530029296875,
+                        "language": null
+                    },
+                    {
+                        "id": "ede967af-9957-40c6-ba6e-cb2f1322608b",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.05897069349884987,
+                            "y": 0.2745475769042969,
+                            "width": 0.12395267933607101,
+                            "height": 0.014332481659948826
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "9fed59f3-f187-4fc0-8d56-bf760b16e8db",
+                            "f59f2953-f958-4f7b-b1b7-4accca116e9d"
+                        ],
+                        "text": "XZY Company",
+                        "confidence": 0.9992245483398438,
+                        "language": null
+                    },
+                    {
+                        "id": "232bf46d-ec50-49b3-bc96-6114be23c89f",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.15449026226997375,
+                            "y": 0.7062241435050964,
+                            "width": 0.0928443893790245,
+                            "height": 0.012337151914834976
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "01/31/2021",
+                        "confidence": 0.9992540740966797,
+                        "language": null
+                    },
+                    {
+                        "id": "f031047e-c73e-432c-8bbc-94bb6031eda0",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.0937902107834816,
+                            "y": 0.2918007969856262,
+                            "width": 0.07061046361923218,
+                            "height": 0.011273195967078209
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Another",
+                        "confidence": 0.9999325561523438,
+                        "language": null
+                    },
+                    {
+                        "id": "c4af3fa9-29a8-4a41-9251-9e3c2d6607e8",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.05909841135144234,
+                            "y": 0.7283279299736023,
+                            "width": 0.03315768763422966,
+                            "height": 0.01057383231818676
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "VAT",
+                        "confidence": 0.9977024841308594,
+                        "language": null
+                    },
+                    {
+                        "id": "7381c892-3007-4755-8479-7d150422466d",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.05961022898554802,
+                            "y": 0.17220760881900787,
+                            "width": 0.06733347475528717,
+                            "height": 0.011523129418492317
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Phone#",
+                        "confidence": 0.9963677215576172,
+                        "language": null
+                    },
+                    {
+                        "id": "20fe9853-4f0c-415f-81e8-bbaa00f93f43",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.3132339119911194,
+                            "y": 0.34211617708206177,
+                            "width": 0.24064600467681885,
+                            "height": 0.014709488488733768
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "receiver@xzycompany.com",
+                        "confidence": 0.9555451202392579,
+                        "language": null
+                    },
+                    {
+                        "id": "5eeacb23-8a13-4003-81b1-7d9c493dc64a",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.0599331259727478,
+                            "y": 0.37997695803642273,
+                            "width": 0.09605710953474045,
+                            "height": 0.013920703902840614
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Description",
+                        "confidence": 0.9994303894042968,
+                        "language": null
+                    },
+                    {
+                        "id": "20280957-0615-4a18-b1c8-4a553cd7f547",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.7548858523368835,
+                            "y": 0.07128024846315384,
+                            "width": 0.18333977460861206,
+                            "height": 0.02501879818737507
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "INVOICE",
+                        "confidence": 0.998227310180664,
+                        "language": null
+                    },
+                    {
+                        "id": "dfb34312-7600-4871-a129-e566b544e61a",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.14791640639305115,
+                            "y": 0.1380518525838852,
+                            "width": 0.05009946972131729,
+                            "height": 0.011666310019791126
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Street",
+                        "confidence": 0.9997714996337891,
+                        "language": null
+                    },
+                    {
+                        "id": "916da279-990d-4d4f-b492-50538af3be3e",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.1978917419910431,
+                            "y": 0.15564081072807312,
+                            "width": 0.033329665660858154,
+                            "height": 0.011009876616299152
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "USA",
+                        "confidence": 0.9997355651855468,
+                        "language": null
+                    },
+                    {
+                        "id": "4106707e-4fbb-4419-a6dd-8f63c181eb29",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.6273831725120544,
+                            "y": 0.614914059638977,
+                            "width": 0.040597978979349136,
+                            "height": 0.011013424023985863
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Total",
+                        "confidence": 0.9990420532226563,
+                        "language": null
+                    },
+                    {
+                        "id": "ca34ae9b-ce9c-4818-a91b-4263b9dc597c",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.7327912449836731,
+                            "y": 0.4438464641571045,
+                            "width": 0.06512059271335602,
+                            "height": 0.01393120177090168
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "$106.04",
+                        "confidence": 0.9999051666259766,
+                        "language": null
+                    },
+                    {
+                        "id": "f5b4c7ba-01b3-4180-ac8a-6d4030163eab",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.059703826904296875,
+                            "y": 0.4700133502483368,
+                            "width": 0.06773323565721512,
+                            "height": 0.011227007955312729
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Product",
+                        "confidence": 0.9996818542480469,
+                        "language": null
+                    },
+                    {
+                        "id": "04f715a2-4cba-40b8-9890-6d6b7cad949a",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.05888254567980766,
+                            "y": 0.24074265360832214,
+                            "width": 0.06374122947454453,
+                            "height": 0.011065744794905186
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "d25154bc-9a29-4314-9879-2ac00a7f99b1",
+                            "ec118fea-540c-4ecc-aba9-08d495afb5af"
+                        ],
+                        "text": "SHIP TO",
+                        "confidence": 0.9993634796142579,
+                        "language": null
+                    },
+                    {
+                        "id": "fb50f9cd-7f3b-4e34-a109-6cd6ebd4edd3",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.05925801768898964,
+                            "y": 0.34255099296569824,
+                            "width": 0.06715750694274902,
+                            "height": 0.011423910968005657
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Phone#",
+                        "confidence": 0.9953094482421875,
+                        "language": null
+                    },
+                    {
+                        "id": "f21660f4-ce11-44aa-b575-94aeb1dcb7d9",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.6589041948318481,
+                            "y": 0.44476547837257385,
+                            "width": 0.009718353860080242,
+                            "height": 0.010968259535729885
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "2f09f110-0317-4cd7-9c19-ea3704a45082"
+                        ],
+                        "text": "2",
+                        "confidence": 0.999581069946289,
+                        "language": null
+                    },
+                    {
+                        "id": "940adf5c-df01-40d7-9aa4-7d7bc2047f01",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.05848155543208122,
+                            "y": 0.25755032896995544,
+                            "width": 0.02999931387603283,
+                            "height": 0.011326349340379238
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "The",
+                        "confidence": 0.9998286437988281,
+                        "language": null
+                    },
+                    {
+                        "id": "405b6595-61fa-4a3e-a7d7-4d878a168908",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.723195493221283,
+                            "y": 0.4665636420249939,
+                            "width": 0.07384614646434784,
+                            "height": 0.013992142863571644
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "25d1b73c-de73-48ce-836d-50119d83b347"
+                        ],
+                        "text": "$2168.32",
+                        "confidence": 0.9998271179199218,
+                        "language": null
+                    },
+                    {
+                        "id": "7f8b6737-bc71-40a0-91af-1d48cbb9d040",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.872251033782959,
+                            "y": 0.37865498661994934,
+                            "width": 0.06933055073022842,
+                            "height": 0.011358014307916164
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Amount",
+                        "confidence": 0.9997822570800782,
+                        "language": null
+                    },
+                    {
+                        "id": "4f747f46-71c2-45b6-a9cf-78d86ede45b7",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.7530519366264343,
+                            "y": 0.7764109969139099,
+                            "width": 0.13449245691299438,
+                            "height": 0.011565007269382477
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "+1 333-333-3333",
+                        "confidence": 0.9686754608154297,
+                        "language": null
+                    },
+                    {
+                        "id": "25d1b73c-de73-48ce-836d-50119d83b347",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.723195493221283,
+                            "y": 0.4665636420249939,
+                            "width": 0.07384614646434784,
+                            "height": 0.013992142863571644
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "$2168.32",
+                        "confidence": 0.9998271179199218,
+                        "language": null
+                    },
+                    {
+                        "id": "29a74327-896f-41dd-9715-461523f64b07",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.05901758372783661,
+                            "y": 0.06689336895942688,
+                            "width": 0.14849333465099335,
+                            "height": 0.014265688136219978
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "b4cf0a2e-7c29-4903-9fa5-529d6e979f0a"
+                        ],
+                        "text": "Amazon.com",
+                        "confidence": 0.9988809967041016,
+                        "language": null
+                    },
+                    {
+                        "id": "716b67e3-8181-4a4a-a22b-6a00bbe4a66e",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.39073747396469116,
+                            "y": 0.7763518691062927,
+                            "width": 0.026760049164295197,
+                            "height": 0.011595065705478191
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "this",
+                        "confidence": 0.9998046112060547,
+                        "language": null
+                    },
+                    {
+                        "id": "936c6d39-b0f5-43e2-8a30-92efdee1a12e",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.14024397730827332,
+                            "y": 0.6874203681945801,
+                            "width": 0.054739002138376236,
+                            "height": 0.011156689375638962
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Terms:",
+                        "confidence": 0.998653793334961,
+                        "language": null
+                    },
+                    {
+                        "id": "bf77aafd-3c29-4fcb-9f81-14eeaf8fb3e4",
+                        "class": "Word",
+                        "boundingBox": {
+                            "x": 0.06008365750312805,
+                            "y": 0.6875495314598083,
+                            "width": 0.07602600753307343,
+                            "height": 0.013843369670212269
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "text": "Payment",
+                        "confidence": 0.9987879943847656,
+                        "language": null
+                    },
+                    {
+                        "id": "1a87630f-896d-498f-964e-bc8102c67a0c",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.05925801768898964,
+                            "y": 0.34240108728408813,
+                            "width": 0.2107829451560974,
+                            "height": 0.011573814786970615
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "fb50f9cd-7f3b-4e34-a109-6cd6ebd4edd3",
+                            "73974651-98c3-4c9e-b360-fcc8245b5410"
+                        ],
+                        "text": "Phone# +1222-222-2222",
+                        "confidence": 0.9912074279785156,
+                        "language": null
+                    },
+                    {
+                        "id": "3e6e82f8-6655-4b50-9562-c628bb9b746b",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.29450148344039917,
+                            "y": 0.172195702791214,
+                            "width": 0.00373749784193933,
+                            "height": 0.013991164043545723
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "62336f62-35a0-475e-97d5-a35b876fef64"
+                        ],
+                        "text": "I",
+                        "confidence": 0.75555419921875,
+                        "language": null
+                    },
+                    {
+                        "id": "c0e5480c-45bf-449c-82e5-a605381fa71b",
+                        "class": "Line",
+                        "boundingBox": {
+                            "x": 0.7476416230201721,
+                            "y": 0.3984556794166565,
+                            "width": 0.04932698979973793,
+                            "height": 0.013930577784776688
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [
+                            "41cd725c-ee0d-4d3a-bb27-c76092d95fdf"
+                        ],
+                        "text": "$1000",
+                        "confidence": 0.9980922698974609,
+                        "language": null
+                    }
+                ]
+            }
+        ],
+        "invoices": [
+            {
+                "pageNumbers": [
+                    1
+                ],
+                "fields": [
+                    {
+                        "id": "bc6d6574-cfc9-429c-a25e-88e37593938f",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.05781373754143715,
+                            "y": 0.2563975155353546,
+                            "width": 0.1993197500705719,
+                            "height": 0.06621456146240234
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "ADDRESS",
+                        "text": "The Receiver\nXZY Company\n789 Another Avenue\nDifferent City, XYZ, USA",
+                        "confidence": 99.30437469482422,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "ce6ec29e-b63b-4a45-83e5-68d21faca250",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.05872655287384987,
+                            "y": 0.2914298176765442,
+                            "width": 0.17782944440841675,
+                            "height": 0.011962276883423328
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "STREET",
+                        "text": "789 Another Avenue",
+                        "confidence": 99.30437469482422,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "3cee59e0-c605-41fb-ba3c-39fd6d27309c",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.05973537266254425,
+                            "y": 0.3075001835823059,
+                            "width": 0.11610517650842667,
+                            "height": 0.015109901316463947
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "CITY",
+                        "text": "Different City,",
+                        "confidence": 99.30437469482422,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "8b3c7929-017f-48b7-9a64-a069ff94660d",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.18185491859912872,
+                            "y": 0.3084582984447479,
+                            "width": 0.03442448377609253,
+                            "height": 0.012823798693716526
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "STATE",
+                        "text": "XYZ,",
+                        "confidence": 99.30437469482422,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "a260f53f-6f59-42de-8f93-aaadc08b9ec8",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.22189439833164215,
+                            "y": 0.3084167242050171,
+                            "width": 0.03412198647856712,
+                            "height": 0.011349737644195557
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "COUNTRY",
+                        "text": "USA",
+                        "confidence": 99.30437469482422,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "e6b0ba39-8bdb-49c4-8b97-38eadc2470f9",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.05811760574579239,
+                            "y": 0.27440181374549866,
+                            "width": 0.1248057633638382,
+                            "height": 0.014479135163128376
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "NAME",
+                        "text": "XZY Company",
+                        "confidence": 98.34846496582031,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "4a9ef037-ab0f-4a8a-9d2d-dbf601891a98",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.05872655287384987,
+                            "y": 0.291409432888031,
+                            "width": 0.19729137420654297,
+                            "height": 0.031201688572764397
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "ADDRESS_BLOCK",
+                        "text": "789 Another Avenue\nDifferent City, XYZ, USA",
+                        "confidence": 98.34846496582031,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "cf29f436-50fe-4e44-a09b-7ffba3cae9f2",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.05861053243279457,
+                            "y": 0.13738064467906952,
+                            "width": 0.1726122945547104,
+                            "height": 0.031934790313243866
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "ADDRESS",
+                        "text": "123 Some Street\nSome City, XYZ, USA",
+                        "confidence": 99.91954803466797,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "6f86f389-abb7-4852-ac5a-7818b81be2e8",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.060652732849121094,
+                            "y": 0.13741575181484222,
+                            "width": 0.13736315071582794,
+                            "height": 0.012394622899591923
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "STREET",
+                        "text": "123 Some Street",
+                        "confidence": 99.91954803466797,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "13095589-e7bd-47bf-91f7-963d50238010",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.05865928903222084,
+                            "y": 0.15447047352790833,
+                            "width": 0.09230741113424301,
+                            "height": 0.014844913966953754
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "CITY",
+                        "text": "Some City,",
+                        "confidence": 99.91954803466797,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "c437dca3-d70e-44ce-8014-b5c81df183c4",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.15674884617328644,
+                            "y": 0.15542840957641602,
+                            "width": 0.0343269445002079,
+                            "height": 0.012467941269278526
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "STATE",
+                        "text": "XYZ,",
+                        "confidence": 99.91954803466797,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "7f85df9d-4744-4d7f-b224-bebd29f63e9b",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.19778648018836975,
+                            "y": 0.15538600087165833,
+                            "width": 0.0334349200129509,
+                            "height": 0.011264804750680923
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "COUNTRY",
+                        "text": "USA",
+                        "confidence": 99.91954803466797,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "95a00ef7-1ca5-4040-8542-418970245fad",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.058650944381952286,
+                            "y": 0.13738064467906952,
+                            "width": 0.17257188260555267,
+                            "height": 0.031934745609760284
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "ADDRESS_BLOCK",
+                        "text": "123 Some Street\nSome City, XYZ, USA",
+                        "confidence": 99.91954803466797,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "a4a2ccca-6085-4df7-a14d-c973b33a39c0",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.15423505008220673,
+                            "y": 0.7055923938751221,
+                            "width": 0.09309960156679153,
+                            "height": 0.012969156727194786
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "DUE_DATE",
+                        "text": "01/31/2021",
+                        "confidence": 99.99596405029297,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "e6353583-ec34-4bc1-a55c-cc6789802232",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.8367053270339966,
+                            "y": 0.15489956736564636,
+                            "width": 0.10130089521408081,
+                            "height": 0.011786064133048058
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "INVOICE_RECEIPT_DATE",
+                        "text": "01-Jan-2021",
+                        "confidence": 99.9786605834961,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "8f507c92-5a7f-4d36-b1bb-b96f7d7efe12",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.8454919457435608,
+                            "y": 0.13782000541687012,
+                            "width": 0.09527089446783066,
+                            "height": 0.012393081560730934
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "INVOICE_RECEIPT_ID",
+                        "text": "123PQR456",
+                        "confidence": 99.64958953857422,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "6633be9e-eaf8-4644-b556-868cd8f780b3",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.12774457037448883,
+                            "y": 0.7277694344520569,
+                            "width": 0.08938048779964447,
+                            "height": 0.011403468437492847
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "TAX_PAYER_ID",
+                        "text": "12-3456789",
+                        "confidence": 99.77257537841797,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "f7caba32-fb69-4c81-9172-d6540f1e24ff",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.12774457037448883,
+                            "y": 0.7277694344520569,
+                            "width": 0.08938048779964447,
+                            "height": 0.011403468437492847
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "VENDOR_VAT_NUMBER",
+                        "text": "12-3456789",
+                        "confidence": 99.77257537841797,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "50fa53c5-f367-4d44-abb4-f51279361529",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.8401337265968323,
+                            "y": 0.24000313878059387,
+                            "width": 0.10107322782278061,
+                            "height": 0.011794626712799072
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "PO_NUMBER",
+                        "text": "098ZYX7654",
+                        "confidence": 99.81371307373047,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "ee782fbc-ca87-446a-8a01-a0c1ed60ab3d",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.2049126923084259,
+                            "y": 0.686652421951294,
+                            "width": 0.06591825932264328,
+                            "height": 0.014433832839131355
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "PAYMENT_TERMS",
+                        "text": "30 days",
+                        "confidence": 99.72148132324219,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "7f088fd3-5b87-4e6e-a779-2c9213ffea31",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.05781373754143715,
+                            "y": 0.2563975155353546,
+                            "width": 0.1993197500705719,
+                            "height": 0.06621456146240234
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "RECEIVER_ADDRESS",
+                        "text": "The Receiver\nXZY Company\n789 Another Avenue\nDifferent City, XYZ, USA",
+                        "confidence": 99.30437469482422,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "6eaad032-bc67-499c-badf-dfc779a9b0ad",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.05811760574579239,
+                            "y": 0.27440181374549866,
+                            "width": 0.1248057633638382,
+                            "height": 0.014479135163128376
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "RECEIVER_NAME",
+                        "text": "XZY Company",
+                        "confidence": 98.34846496582031,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "3e8c77c3-81b3-4bb1-b3f9-945a44d78bcc",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.1383085399866104,
+                            "y": 0.34227362275123596,
+                            "width": 0.13173240423202515,
+                            "height": 0.01160428486764431
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "RECEIVER_PHONE",
+                        "text": "+1222-222-2222",
+                        "confidence": 99.91519165039062,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "6cc7d156-add3-4bd6-bd00-7735e7fb612f",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.8668329119682312,
+                            "y": 0.5731576681137085,
+                            "width": 0.07408972084522247,
+                            "height": 0.014277497306466103
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "SUBTOTAL",
+                        "text": "$6169.40",
+                        "confidence": 99.99310302734375,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "03215e36-386d-40e5-8f7e-bfb7bdf5a8f7",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.8861570358276367,
+                            "y": 0.5930389165878296,
+                            "width": 0.05425101891160011,
+                            "height": 0.014340916648507118
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "TAX",
+                        "text": "$61.69",
+                        "confidence": 99.98973846435547,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "296a8467-d266-4fb7-a085-c4243294eb18",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.8659243583679199,
+                            "y": 0.6137597560882568,
+                            "width": 0.07461076974868774,
+                            "height": 0.013744529336690903
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "TOTAL",
+                        "text": "$6231.09",
+                        "confidence": 99.99976348876953,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "39c834ca-8fd5-4f52-83f6-d3ba41e0bb20",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.05861053243279457,
+                            "y": 0.13738064467906952,
+                            "width": 0.1726122945547104,
+                            "height": 0.031934790313243866
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "VENDOR_ADDRESS",
+                        "text": "123 Some Street\nSome City, XYZ, USA",
+                        "confidence": 99.91954803466797,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "3640c56f-296e-42ac-9aaf-efa4ef58ab5c",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.138108029961586,
+                            "y": 0.17208267748355865,
+                            "width": 0.13142743706703186,
+                            "height": 0.01134988758713007
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "VENDOR_PHONE",
+                        "text": "+1333-333-3333",
+                        "confidence": 99.83761596679688,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "9496dd0b-748b-461d-a507-e1c8cebf29a0",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.7516201138496399,
+                            "y": 0.7761880159378052,
+                            "width": 0.1359243094921112,
+                            "height": 0.011789429001510143
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "VENDOR_PHONE",
+                        "text": "+1 333-333-3333",
+                        "confidence": 99.56238555908203,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "3d3465ad-abed-4e8b-b057-658cc0b4cdc9",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.327149897813797,
+                            "y": 0.17088085412979126,
+                            "width": 0.2290399968624115,
+                            "height": 0.014639684930443764
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "VENDOR_URL",
+                        "text": "https: //www.amazon.com",
+                        "confidence": 99.45208740234375,
+                        "pageNumber": 1
+                    },
+                    {
+                        "id": "f490cfb9-1a63-491c-b5ca-27ec9d95b6b1",
+                        "class": "Field",
+                        "boundingBox": {
+                            "x": 0.3061330318450928,
+                            "y": 0.6476566791534424,
+                            "width": 0.11760164052248001,
+                            "height": 0.011522564105689526
+                        },
+                        "metadata": null,
+                        "tags": [],
+                        "childrenIds": [],
+                        "type": "VENDOR_URL",
+                        "text": "Amazon.com",
+                        "confidence": 34.217124938964844,
+                        "pageNumber": 1
+                    }
+                ],
+                "lineItemGroups": [
+                    {
+                        "LineItems": [
+                            [
+                                {
+                                    "id": "d4578138-4696-4682-9342-493e75393f8a",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.05903458595275879,
+                                        "y": 0.4013509452342987,
+                                        "width": 0.08057546615600586,
+                                        "height": 0.012441347353160381
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "ITEM",
+                                    "text": "Product 1",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                },
+                                {
+                                    "id": "0cacd69c-fa6f-4789-aec4-a593ac717a13",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.6571338772773743,
+                                        "y": 0.3985287547111511,
+                                        "width": 0.011726973578333855,
+                                        "height": 0.011465470306575298
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "QUANTITY",
+                                    "text": "1",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                },
+                                {
+                                    "id": "b3dd47f8-31b9-4a8f-951c-0344ce5827ec",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.7475032210350037,
+                                        "y": 0.3978644609451294,
+                                        "width": 0.04946533963084221,
+                                        "height": 0.014521938748657703
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "UNIT_PRICE",
+                                    "text": "$1000",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                },
+                                {
+                                    "id": "42c0e80e-83dd-437e-b148-356e99c23a5d",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.8916630148887634,
+                                        "y": 0.39774733781814575,
+                                        "width": 0.049237433820962906,
+                                        "height": 0.014550633728504181
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "PRICE",
+                                    "text": "$1000",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                },
+                                {
+                                    "id": "0dfc9c4a-0023-4b9f-9c1e-fbee8cee32c3",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.05903320759534836,
+                                        "y": 0.3977147936820984,
+                                        "width": 0.8818677663803101,
+                                        "height": 0.016077516600489616
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "EXPENSE_ROW",
+                                    "text": "Product 1 1 $1000 $1000",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                }
+                            ],
+                            [
+                                {
+                                    "id": "69ce2f49-76fe-45f1-88c3-ff623551c6be",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.058331895619630814,
+                                        "y": 0.4235970079898834,
+                                        "width": 0.07794027775526047,
+                                        "height": 0.012187579646706581
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "ITEM",
+                                    "text": "Service 3",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                },
+                                {
+                                    "id": "a654bf83-bb09-4165-8b09-9962a41b58a7",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.5649765133857727,
+                                        "y": 0.4210105538368225,
+                                        "width": 0.1350720375776291,
+                                        "height": 0.014148080721497536
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "OTHER",
+                                    "text": "",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                },
+                                {
+                                    "id": "41c9c8c7-9c5c-40ea-ab66-72e85a0f907b",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.7475213408470154,
+                                        "y": 0.4209102690219879,
+                                        "width": 0.04909885302186012,
+                                        "height": 0.01388908177614212
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "UNIT_PRICE",
+                                    "text": "$2789",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                },
+                                {
+                                    "id": "c84e9787-3873-46da-9110-f330d982514b",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.8916824460029602,
+                                        "y": 0.4207609295845032,
+                                        "width": 0.04877569526433945,
+                                        "height": 0.014020467177033424
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "PRICE",
+                                    "text": "$2789",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                },
+                                {
+                                    "id": "38bc380a-dd5a-46b7-ad7f-6dec4bb226b1",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.05833091586828232,
+                                        "y": 0.4207609295845032,
+                                        "width": 0.8821273446083069,
+                                        "height": 0.015023660846054554
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "EXPENSE_ROW",
+                                    "text": "Service 3 $2789 $2789",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                }
+                            ],
+                            [
+                                {
+                                    "id": "ad5c065d-fa80-48e7-a0d4-516740151ec5",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.058802660554647446,
+                                        "y": 0.44660288095474243,
+                                        "width": 0.08372925966978073,
+                                        "height": 0.011929430067539215
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "ITEM",
+                                    "text": "Product 2",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                },
+                                {
+                                    "id": "d86e94d0-c013-47f5-a453-5527b6f70cdc",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.6552374958992004,
+                                        "y": 0.4440528154373169,
+                                        "width": 0.016791149973869324,
+                                        "height": 0.011684735305607319
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "QUANTITY",
+                                    "text": "2",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                },
+                                {
+                                    "id": "6fa338d3-2926-48e3-ad4c-7d855bcdf665",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.7325218319892883,
+                                        "y": 0.4429216980934143,
+                                        "width": 0.06539000570774078,
+                                        "height": 0.014856270514428616
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "UNIT_PRICE",
+                                    "text": "$106.04",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                },
+                                {
+                                    "id": "bb7d5e21-a3d2-486f-85e2-b463c5619d8f",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.8766846656799316,
+                                        "y": 0.44350746273994446,
+                                        "width": 0.06454523652791977,
+                                        "height": 0.014136954210698605
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "PRICE",
+                                    "text": "$212.08",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                },
+                                {
+                                    "id": "ddb038fb-f93c-483a-89fe-04796f815e88",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.05880118906497955,
+                                        "y": 0.4427729845046997,
+                                        "width": 0.8825160264968872,
+                                        "height": 0.015759311616420746
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "EXPENSE_ROW",
+                                    "text": "Product 2 2 $106.04 $212.08",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                }
+                            ],
+                            [
+                                {
+                                    "id": "f018557f-7e0f-4468-b3a8-cb2100e81cb8",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.058813877403736115,
+                                        "y": 0.46945565938949585,
+                                        "width": 0.08319933712482452,
+                                        "height": 0.01178563293069601
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "ITEM",
+                                    "text": "Product 3",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                },
+                                {
+                                    "id": "34fcccf0-f76a-4136-89e9-b5b2af571a98",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.6574347615242004,
+                                        "y": 0.46680307388305664,
+                                        "width": 0.011546583846211433,
+                                        "height": 0.011402793228626251
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "QUANTITY",
+                                    "text": "1",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                },
+                                {
+                                    "id": "a98395d8-412a-4bad-905b-7132440b4c20",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.7225285172462463,
+                                        "y": 0.4659363627433777,
+                                        "width": 0.07451315224170685,
+                                        "height": 0.014620094560086727
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "UNIT_PRICE",
+                                    "text": "$2168.32",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                },
+                                {
+                                    "id": "295e9126-7355-4cee-b7b7-ca18572621de",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.8666918873786926,
+                                        "y": 0.46578675508499146,
+                                        "width": 0.07487425953149796,
+                                        "height": 0.014603019692003727
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "PRICE",
+                                    "text": "$2168.32",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                },
+                                {
+                                    "id": "0cde01f6-264a-4852-bcc1-6186ea725e2a",
+                                    "class": "Field",
+                                    "boundingBox": {
+                                        "x": 0.05881248414516449,
+                                        "y": 0.46578675508499146,
+                                        "width": 0.8827536702156067,
+                                        "height": 0.015456214547157288
+                                    },
+                                    "metadata": null,
+                                    "tags": [],
+                                    "childrenIds": [],
+                                    "type": "EXPENSE_ROW",
+                                    "text": "Product 3 1 $2168.32 $2168.32",
+                                    "confidence": 70,
+                                    "pageNumber": 1
+                                }
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
